@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mrudula | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="#home">mrudula<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+
+    <nav id="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-button">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <div class="hero-content reveal">
+        <span class="welcome">✿ Welcome to my portfolio</span>
+
+        <p class="small-heading">HELLO, I'M</p>
+
+        <h1>Mrudula<br>
+          <span class="gradient-text">Tadlimbekar.</span>
+        </h1>
+
+        <h2>I'm a <span id="typing"></span><span class="cursor">|</span></h2>
+
+        <p class="description">
+          A final-year Artificial Intelligence and Data Science student
+          who enjoys coding, exploring new technologies and turning
+          creative ideas into practical projects.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="primary-btn">Explore My Work ↗</a>
+          <a href="#contact" class="secondary-btn">Contact Me</a>
+          <a href="assets/Mrudula_Resume.pdf"
+   class="btn btn-primary"
+   download>
+   Download Resume ↓
+</a>
+        </div>
+
+        <p class="hero-note">♡ Learning something new every day.</p>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="circle circle-one"></div>
+        <div class="circle circle-two"></div>
+
+        <div class="profile-card">
+          <div class="card-top">
+            <span class="dot pink"></span>
+            <span class="dot purple"></span>
+            <span class="dot blue"></span>
+            <span class="file-name">about_me.py</span>
+          </div>
+
+          <div class="code">
+            <p><span class="purple">class</span> Developer:</p>
+            <p class="indent"><span class="pink">name</span> = "Mrudula"</p>
+            <p class="indent"><span class="pink">field</span> = "AI & DS"</p>
+            <p class="indent"><span class="pink">skills</span> = [</p>
+            <p class="indent2">"Python",</p>
+            <p class="indent2">"Java",</p>
+            <p class="indent2">"SQL"</p>
+            <p class="indent">]</p>
+            <p class="indent"><span class="purple">def</span> dream():</p>
+            <p class="indent2">return "Keep building!"</p>
+            <p class="sparkle">✦</p>
+          </div>
+        </div>
+
+        <span class="floating-note note-one">✿ Creative thinker</span>
+        <span class="floating-note note-two">♡ Always learning</span>
+      </div>
+    </section>
+
+   
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="section-title reveal">
+    <span>01 / ABOUT ME</span>
+    <h2>A little about <em>me.</em></h2>
+  </div>
+
+  <div class="about-with-photo reveal">
+
+    <div class="about-photo">
+      <img src="images/profile.jpg" alt="My profile photo">
+    </div>
+
+    <div class="about-text">
+      <h3>Curious mind, creative ideas and a love for technology.</h3>
+
+      <p>
+        I'm a final-year B.Tech student pursuing Artificial Intelligence
+        and Data Science at Jawaharlal Nehru Engineering College,
+        MGM University.
+      </p>
+
+      <p>
+        I enjoy working with programming, databases, computer vision
+        and web technologies. Through academic projects, I've explored
+        how technology can be used to solve real-world problems.
+      </p>
+
+      <p>
+        I'm continuously improving my skills and looking forward to
+        learning, collaborating and growing as a developer.
+      </p>
+    </div>
+
+  </div>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="section-title reveal">
+    <span>03 / MY PROJECTS</span>
+    <h2>Made with <em>curiosity.</em></h2>
+    <p>Some of the projects I've worked on.</p>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- PROJECT 01 -->
+    <a href="https://github.com/mrudula902/hand-gesture-recognition"
+       target="_blank" rel="noopener noreferrer"
+       class="project-card reveal">
+      <div class="project-number">PROJECT 01</div>
+      <div class="project-emoji">✋</div>
+      <h3>Hand Gesture to Text Converter</h3>
+      <p>A computer vision project that recognises selected hand gestures and converts them into text.</p>
+      <div class="tags">
+        <span>Python</span><span>OpenCV</span>
+      </div>
+    </a>
+
+    <!-- PROJECT 02 -->
+    <article class="project-card reveal">
+      <div class="project-number">PROJECT 02</div>
+      <div class="project-emoji">🎙</div>
+      <h3>VoiceMate</h3>
+      <p>A Python voice assistant project exploring speech recognition and operating-system interactions.</p>
+      <div class="tags">
+        <span>Python</span><span>SpeechRecognition</span>
+      </div>
+    </article>
+
+    <!-- PROJECT 03 -->
+    <a href="https://github.com/mrudula902/Medicine-Donation-System"
+       target="_blank" rel="noopener noreferrer"
+       class="project-card reveal">
+      <div class="project-number">PROJECT 03</div>
+      <div class="project-emoji">💊</div>
+      <h3>Medicine Donation Management System</h3>
+      <p>A DBMS mini project designed to manage medicine donations and maintain organised records of donated medicines.</p>
+      <div class="tags">
+        <span>SQL</span><span>DBMS</span><span>Database Design</span>
+      </div>
+    </a>
+
+    <!-- PROJECT 04 -->
+    <a href="https://github.com/madhavidayma21/blockchain-land-registry"
+       target="_blank" rel="noopener noreferrer"
+       class="project-card reveal">
+      <div class="project-number">PROJECT 04</div>
+      <div class="project-emoji">⛓</div>
+      <h3>Blockchain Land Registry</h3>
+      <p>An academic project exploring secure land records using blockchain and smart contracts.</p>
+      <div class="tags">
+        <span>Solidity</span><span>Hardhat</span><span>React</span>
+      </div>
+    </a>
+
+    <!-- PROJECT 05 -->
+    <a href="https://github.com/mrudula902/autonomous-drone-project"
+       target="_blank" rel="noopener noreferrer"
+       class="project-card reveal">
+      <div class="project-number">PROJECT 05</div>
+      <div class="project-emoji">🚁</div>
+      <h3>Autonomous Drone Mission Planner</h3>
+      <p>A web-based mission planning system for creating waypoint routes, configuring flight settings and exporting mission data.</p>
+      <div class="tags">
+        <span>React</span><span>Leaflet</span><span>Python</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+
+    <!-- EDUCATION -->
+    <section class="section tinted-section" id="education">
+      <div class="section-title reveal">
+        <span>04 / EDUCATION</span>
+        <h2>My learning <em>journey.</em></h2>
+      </div>
+
+      <div class="education-card reveal">
+        <span class="education-icon">🎓</span>
+        <div>
+          <span class="education-date">FINAL YEAR</span>
+          <h3>Bachelor of Technology</h3>
+          <p>Artificial Intelligence and Data Science</p>
+          <p>Jawaharlal Nehru Engineering College, MGM University</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="reveal">
+        <span class="small-heading">05 / LET'S CONNECT</span>
+        <h2>Let's create something<br><em>meaningful together.</em></h2>
+        <p>
+          Open to internship opportunities, collaborations
+          and learning experiences.
+        </p>
+
+        <a class="primary-btn" href="mailto:YOUR_EMAIL@example.com">
+          Say Hello ♡
+        </a>
+
+        <div class="social-links">
+          <a href="https://github.com/mrudula902" target="_blank">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/mrudula-tadlimbekar-447517346/" target="_blank">LinkedIn ↗</a>
+         <a href="mailto:mtadlimbekar@gmail.com">Email ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">mrudula<span>.</span></a>
+    <p>Made with ♡ and a little bit of code.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+</body>
+</html>
